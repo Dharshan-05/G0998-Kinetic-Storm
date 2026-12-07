@@ -43,3 +43,4 @@
 - `[063]` Validate keyboard A/D and Arrow key potentiometer fine adjustment
 - `[064]` Validate keyboard mirror toggle and angle stepping controls
 - `[065]` Validate Space/P pause toggle and R instant level restart
+- `[066]` Validate mouse wheel and drag responsiveness on potentiometer
