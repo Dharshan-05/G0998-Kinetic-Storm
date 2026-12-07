@@ -62,3 +62,4 @@
 - `[082]` Verify Win overlay and Next Level progression flow
 - `[083]` Verify Lose / Collapse overlay and instant Retry flow
 - `[084]` Verify Campaign Complete summary after Level 20
+- `[085]` Verify Motor A pipe glow intensity proportional to load
