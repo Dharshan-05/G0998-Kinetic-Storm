@@ -55,3 +55,4 @@
 - `[075]` Audit particle budget caps for storm rain and core sparks
 - `[076]` Audit state reset on pause, restart, and level select transitions
 - `[077]` Audit audio context unlock on first user gesture
+- `[078]` Audit zero console errors on boot and menu navigation
