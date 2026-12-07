@@ -70,3 +70,4 @@
 - `[090]` Verify mirror cyan/amber edge highlights under beam deflection
 - `[091]` Verify potentiometer tick marks and knob specular shading
 - `[092]` Verify bottom-left GUST INCOMING red hazard border contrast
+- `[093]` Verify bottom-right STABILITY green ECG waveform rendering
