@@ -17,3 +17,4 @@
 - `[037]` Verify Main Menu button order: START SYSTEM, LEVELS, STORM PROTOCOL, HOW TO PLAY, SETTINGS
 - `[038]` Verify LEVELS button frame, typography, and spacing match main menu
 - `[039]` Verify Level 01 Calibration Mode two-motor split objective
+- `[040]` Verify Level 02 Storm Calibration gust surge handling
