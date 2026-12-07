@@ -65,3 +65,4 @@
 - `[085]` Verify Motor A pipe glow intensity proportional to load
 - `[086]` Verify Motor B pipe glow intensity proportional to load
 - `[087]` Verify central rotor ring counter-rotation speed with power
+- `[088]` Verify storm lightning flash synchronization with thunder SFX
