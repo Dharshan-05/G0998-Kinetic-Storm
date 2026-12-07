@@ -19,3 +19,4 @@
 - `[039]` Verify Level 01 Calibration Mode two-motor split objective
 - `[040]` Verify Level 02 Storm Calibration gust surge handling
 - `[041]` Verify Level 03 Crosswind Shift mirror re-angling
+- `[042]` Verify Level 04 Dual Load Harmonic potentiometer precision
