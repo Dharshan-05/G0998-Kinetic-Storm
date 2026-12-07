@@ -52,3 +52,4 @@
 - `[072]` Audit canvas DPR scaling across 1920x1080 and 1280x720
 - `[073]` Audit HUD layout lock and zero overlapping panel edges
 - `[074]` Audit central core visual prominence vs left/right mirror intensity
+- `[075]` Audit particle budget caps for storm rain and core sparks
