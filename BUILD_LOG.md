@@ -33,3 +33,4 @@
 - `[053]` Verify Level 15 Cyan Surge Motor A compensation
 - `[054]` Verify Level 16 Cyclone Eye multi-gust sequence
 - `[055]` Verify Level 17 Magnetic Shear rapid target split transitions
+- `[056]` Verify Level 18 Tempest Gate narrow stability window
