@@ -64,3 +64,4 @@
 - `[084]` Verify Campaign Complete summary after Level 20
 - `[085]` Verify Motor A pipe glow intensity proportional to load
 - `[086]` Verify Motor B pipe glow intensity proportional to load
+- `[087]` Verify central rotor ring counter-rotation speed with power
