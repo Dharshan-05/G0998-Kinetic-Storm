@@ -21,3 +21,4 @@
 - `[041]` Verify Level 03 Crosswind Shift mirror re-angling
 - `[042]` Verify Level 04 Dual Load Harmonic potentiometer precision
 - `[043]` Verify Level 05 Gale Threshold stability recovery
+- `[044]` Verify Level 06 Asymmetric Torque 70/30 target split
