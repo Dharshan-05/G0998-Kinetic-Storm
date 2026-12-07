@@ -45,3 +45,4 @@
 - `[065]` Validate Space/P pause toggle and R instant level restart
 - `[066]` Validate mouse wheel and drag responsiveness on potentiometer
 - `[067]` Validate audio Web Audio storm rumble and thunder transients
+- `[068]` Validate Motor A/B pitch modulation tied to live RPM telemetry
