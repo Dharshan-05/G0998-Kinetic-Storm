@@ -71,3 +71,4 @@
 - `[091]` Verify potentiometer tick marks and knob specular shading
 - `[092]` Verify bottom-left GUST INCOMING red hazard border contrast
 - `[093]` Verify bottom-right STABILITY green ECG waveform rendering
+- `[094]` Verify top-left KINETIC STORM title and back-to-menu control
