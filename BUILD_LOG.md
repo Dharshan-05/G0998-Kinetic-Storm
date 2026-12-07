@@ -84,3 +84,4 @@
 - `[104]` Confirm full game loop stability across all 20 levels
 - `[105]` Confirm repository file structure and clean working tree
 - `[106]` Confirm release documentation and control bindings
+- `[107]` Finalize 107-commit release baseline for G0998 Kinetic Storm
