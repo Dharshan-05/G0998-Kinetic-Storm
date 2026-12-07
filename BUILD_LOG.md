@@ -53,3 +53,4 @@
 - `[073]` Audit HUD layout lock and zero overlapping panel edges
 - `[074]` Audit central core visual prominence vs left/right mirror intensity
 - `[075]` Audit particle budget caps for storm rain and core sparks
+- `[076]` Audit state reset on pause, restart, and level select transitions
