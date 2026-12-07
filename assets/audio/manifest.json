@@ -1,0 +1,15 @@
+{
+  "audioArchitecture": "Web Audio API procedural synthesis in src/audio.js",
+  "categories": [
+    "potentiometer_detent",
+    "mechanical_click",
+    "mirror_servo_45deg",
+    "motor_a_hum",
+    "motor_b_hum",
+    "storm_wind_bed",
+    "gust_warning_alarm",
+    "stability_critical_beep",
+    "system_stall_powerdown",
+    "system_stabilized_chord"
+  ]
+}
