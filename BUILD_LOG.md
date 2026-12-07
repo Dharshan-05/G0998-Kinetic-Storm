@@ -57,3 +57,4 @@
 - `[077]` Audit audio context unlock on first user gesture
 - `[078]` Audit zero console errors on boot and menu navigation
 - `[079]` Audit zero uncaught page errors across level transitions
+- `[080]` Audit zero failed HTTP asset requests on localhost:8080
