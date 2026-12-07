@@ -36,3 +36,4 @@
 - `[056]` Verify Level 18 Tempest Gate narrow stability window
 - `[057]` Verify Level 19 Critical Voltage penultimate storm test
 - `[058]` Verify Level 20 Kinetic Storm Finale full-machine mastery
+- `[059]` Verify 20-level unlock progression and completion persistence
