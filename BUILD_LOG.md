@@ -38,3 +38,4 @@
 - `[058]` Verify Level 20 Kinetic Storm Finale full-machine mastery
 - `[059]` Verify 20-level unlock progression and completion persistence
 - `[060]` Verify STORM PROTOCOL briefing modal and lore telemetry
+- `[061]` Verify HOW TO PLAY control guide for mouse and keyboard
