@@ -75,3 +75,4 @@
 - `[095]` Verify top-center LEVEL X / 20 and mode subtitle alignment
 - `[096]` Verify responsive canvas centering on ultrawide and laptop screens
 - `[097]` Verify README documentation and local HTTP launch instructions
+- `[098]` Verify asset manifests for audio, sprites, and textures
