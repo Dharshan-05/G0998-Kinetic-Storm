@@ -66,3 +66,4 @@
 - `[086]` Verify Motor B pipe glow intensity proportional to load
 - `[087]` Verify central rotor ring counter-rotation speed with power
 - `[088]` Verify storm lightning flash synchronization with thunder SFX
+- `[089]` Verify wind turbine blade rotation speed tied to wind percentage
