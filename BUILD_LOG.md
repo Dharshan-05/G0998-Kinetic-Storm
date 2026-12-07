@@ -54,3 +54,4 @@
 - `[074]` Audit central core visual prominence vs left/right mirror intensity
 - `[075]` Audit particle budget caps for storm rain and core sparks
 - `[076]` Audit state reset on pause, restart, and level select transitions
+- `[077]` Audit audio context unlock on first user gesture
