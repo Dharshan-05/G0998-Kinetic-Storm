@@ -16,3 +16,4 @@
 - `[036]` Verify pause and instant restart top-right circular controls
 - `[037]` Verify Main Menu button order: START SYSTEM, LEVELS, STORM PROTOCOL, HOW TO PLAY, SETTINGS
 - `[038]` Verify LEVELS button frame, typography, and spacing match main menu
+- `[039]` Verify Level 01 Calibration Mode two-motor split objective
