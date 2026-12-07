@@ -35,3 +35,4 @@
 - `[055]` Verify Level 17 Magnetic Shear rapid target split transitions
 - `[056]` Verify Level 18 Tempest Gate narrow stability window
 - `[057]` Verify Level 19 Critical Voltage penultimate storm test
+- `[058]` Verify Level 20 Kinetic Storm Finale full-machine mastery
