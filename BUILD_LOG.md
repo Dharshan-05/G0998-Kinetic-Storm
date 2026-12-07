@@ -73,3 +73,4 @@
 - `[093]` Verify bottom-right STABILITY green ECG waveform rendering
 - `[094]` Verify top-left KINETIC STORM title and back-to-menu control
 - `[095]` Verify top-center LEVEL X / 20 and mode subtitle alignment
+- `[096]` Verify responsive canvas centering on ultrawide and laptop screens
