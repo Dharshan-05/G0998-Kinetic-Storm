@@ -41,3 +41,4 @@
 - `[061]` Verify HOW TO PLAY control guide for mouse and keyboard
 - `[062]` Verify SETTINGS volume sliders and audio toggle persistence
 - `[063]` Validate keyboard A/D and Arrow key potentiometer fine adjustment
+- `[064]` Validate keyboard mirror toggle and angle stepping controls
