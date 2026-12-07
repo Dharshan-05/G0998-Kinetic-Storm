@@ -77,3 +77,4 @@
 - `[097]` Verify README documentation and local HTTP launch instructions
 - `[098]` Verify asset manifests for audio, sprites, and textures
 - `[099]` Verify clean .gitignore excluding .playwright-mcp session logs
+- `[100]` Verify visual micro-polish pass on left mirror and central core
