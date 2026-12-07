@@ -46,3 +46,4 @@
 - `[066]` Validate mouse wheel and drag responsiveness on potentiometer
 - `[067]` Validate audio Web Audio storm rumble and thunder transients
 - `[068]` Validate Motor A/B pitch modulation tied to live RPM telemetry
+- `[069]` Validate gust warning klaxon and stability critical alarm
