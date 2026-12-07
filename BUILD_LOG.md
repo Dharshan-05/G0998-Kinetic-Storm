@@ -50,3 +50,4 @@
 - `[070]` Validate level completion fanfare and button hover/click SFX
 - `[071]` Audit fixed-timestep stability during high-gust frames
 - `[072]` Audit canvas DPR scaling across 1920x1080 and 1280x720
+- `[073]` Audit HUD layout lock and zero overlapping panel edges
