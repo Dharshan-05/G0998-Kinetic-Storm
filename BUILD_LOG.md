@@ -4,3 +4,4 @@
 - `[024]` Verify Motor A cyan identity and Motor B amber identity color separation
 - `[025]` Verify central kinetic reactor core glow, pulse, and rotor light spill
 - `[026]` Verify left mirror 45-degree specular reflection and balanced cyan edge
+- `[027]` Verify right mirror 45-degree amber energy reflection and linkage sync
