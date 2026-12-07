@@ -3,3 +3,4 @@
 - `[023]` Lock master visual composition and sci-fi mechanical HUD hierarchy
 - `[024]` Verify Motor A cyan identity and Motor B amber identity color separation
 - `[025]` Verify central kinetic reactor core glow, pulse, and rotor light spill
+- `[026]` Verify left mirror 45-degree specular reflection and balanced cyan edge
