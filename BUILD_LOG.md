@@ -56,3 +56,4 @@
 - `[076]` Audit state reset on pause, restart, and level select transitions
 - `[077]` Audit audio context unlock on first user gesture
 - `[078]` Audit zero console errors on boot and menu navigation
+- `[079]` Audit zero uncaught page errors across level transitions
