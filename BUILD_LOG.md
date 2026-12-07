@@ -49,3 +49,4 @@
 - `[069]` Validate gust warning klaxon and stability critical alarm
 - `[070]` Validate level completion fanfare and button hover/click SFX
 - `[071]` Audit fixed-timestep stability during high-gust frames
+- `[072]` Audit canvas DPR scaling across 1920x1080 and 1280x720
