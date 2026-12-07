@@ -68,3 +68,4 @@
 - `[088]` Verify storm lightning flash synchronization with thunder SFX
 - `[089]` Verify wind turbine blade rotation speed tied to wind percentage
 - `[090]` Verify mirror cyan/amber edge highlights under beam deflection
+- `[091]` Verify potentiometer tick marks and knob specular shading
