@@ -10,3 +10,4 @@
 - `[030]` Verify kinetic potentiometer interactive drag and 60%/40% split readout
 - `[031]` Verify target split header indicator alignment above central machine
 - `[032]` Verify WIND percentage gauge and segmented bar telemetry
+- `[033]` Verify STABILITY waveform pulse and percentage meter
