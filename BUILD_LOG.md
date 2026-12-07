@@ -83,3 +83,4 @@
 - `[103]` Confirm zero console errors on localhost:8080
 - `[104]` Confirm full game loop stability across all 20 levels
 - `[105]` Confirm repository file structure and clean working tree
+- `[106]` Confirm release documentation and control bindings
