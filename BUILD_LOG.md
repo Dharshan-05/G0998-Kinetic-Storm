@@ -32,3 +32,4 @@
 - `[052]` Verify Level 14 Amber Overload Motor B thermal stress
 - `[053]` Verify Level 15 Cyan Surge Motor A compensation
 - `[054]` Verify Level 16 Cyclone Eye multi-gust sequence
+- `[055]` Verify Level 17 Magnetic Shear rapid target split transitions
