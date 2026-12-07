@@ -58,3 +58,4 @@
 - `[078]` Audit zero console errors on boot and menu navigation
 - `[079]` Audit zero uncaught page errors across level transitions
 - `[080]` Audit zero failed HTTP asset requests on localhost:8080
+- `[081]` Verify Level Select 20-level grid lock/unlock states
