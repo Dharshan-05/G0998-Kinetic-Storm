@@ -23,3 +23,4 @@
 - `[043]` Verify Level 05 Gale Threshold stability recovery
 - `[044]` Verify Level 06 Asymmetric Torque 70/30 target split
 - `[045]` Verify Level 07 Lightning Surge rapid gust cadence
+- `[046]` Verify Level 08 Turbine Resonance wind-load balancing
