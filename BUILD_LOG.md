@@ -12,3 +12,4 @@
 - `[032]` Verify WIND percentage gauge and segmented bar telemetry
 - `[033]` Verify STABILITY waveform pulse and percentage meter
 - `[034]` Verify GUST INCOMING alert badge pulsing state
+- `[035]` Verify Motor A and Motor B live RPM and load bar responsiveness
