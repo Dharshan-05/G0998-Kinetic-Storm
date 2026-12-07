@@ -28,3 +28,4 @@
 - `[048]` Verify Level 10 Storm Protocol I mid-campaign escalation
 - `[049]` Verify Level 11 Mirror Inversion counter-angle calibration
 - `[050]` Verify Level 12 Squall Front sustained high wind load
+- `[051]` Verify Level 13 Reactor Drift continuous split tracking
