@@ -30,3 +30,4 @@
 - `[050]` Verify Level 12 Squall Front sustained high wind load
 - `[051]` Verify Level 13 Reactor Drift continuous split tracking
 - `[052]` Verify Level 14 Amber Overload Motor B thermal stress
+- `[053]` Verify Level 15 Cyan Surge Motor A compensation
