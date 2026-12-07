@@ -1,0 +1,6 @@
+{
+  "name": "G0998-Kinetic-Storm-Assets",
+  "audio": "Synthesized dynamically via Web Audio API in src/audio.js (zero external binary dependency).",
+  "textures": "Procedurally generated offscreen Canvas textures (gunmetal brush, hex carbon, scanline grid) in src/renderer.js.",
+  "sprites": "Vector/Canvas mechanical components rendered dynamically in src/entities/."
+}
